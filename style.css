@@ -1,0 +1,150 @@
+
+:root {
+  --light-bg: #fef5f7;
+  --light-card: #ffffff;
+  --light-text: #4a1c2a;
+  --dark-bg: #2b121b;
+  --dark-card: #3b1a27;
+  --dark-text: #fceff2;
+  --accent: #800020;
+  --radius: 12px;
+  --shadow: 0 4px 16px rgba(128, 0, 32, 0.2);
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  transition: var(--transition);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  background: var(--light-bg);
+  color: var(--light-text);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.dark {
+  background: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+h1 {
+  font-size: 2.8rem;
+  color: var(--accent);
+  margin: 0;
+}
+
+#toggle-theme {
+  background: none;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--accent);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+#toggle-theme:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+.app-card {
+  background: var(--light-card);
+  color: var(--light-text);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transform: translateY(0);
+  transition: transform 0.2s ease, background 0.3s ease, color 0.3s ease;
+}
+body.dark .app-card {
+  background: var(--dark-card);
+  color: var(--dark-text);
+}
+.app-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.app-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  display: block;
+}
+
+
+.app-card p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.shortcut-row {
+  background: var(--light-card);
+  padding: 14px 18px;
+  margin: 14px 0;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  font-size: 1rem;
+  transform: scale(1);
+  transition: transform 0.2s ease;
+}
+.shortcut-row:hover {
+  transform: scale(1.02);
+}
+body.dark .shortcut-row {
+  background: var(--dark-card);
+}
+
+.shortcut {
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 24px;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: bold;
+  border-bottom: 1px solid transparent;
+  transition: border 0.3s ease;
+}
+.back-btn:hover {
+  border-bottom: 1px solid var(--accent);
+}

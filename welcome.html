@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome | Keyboard Shortcut Hub</title>
+  <style>
+    :root {
+      --bg-color: #fef5f7;
+      --text-color: #4a1c2a;
+      --accent: #800020;
+      --button-bg: #fff;
+      --button-text: #800020;
+      --button-hover-bg: #800020;
+      --button-hover-text: #fff;
+      --transition: 0.3s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      /* background-color:#fbe9ea; */
+      background-color: #fff5f7;
+      color: var(--text-color);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .welcome-container {
+      text-align: center;
+      padding: 40px;
+      max-width: 600px;
+      animation: slideUp 1.2s ease;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+    }
+
+    .get-started-btn {
+      padding: 14px 28px;
+      font-size: 1.1rem;
+      border: 2px solid var(--accent);
+      background-color: var(--button-bg);
+      color: var(--button-text);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color var(--transition), color var(--transition), transform var(--transition);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .get-started-btn:hover {
+      background-color: var(--button-hover-bg);
+      color: var(--button-hover-text);
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to   { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-container">
+    <h1>Welcome to Keyboard Shortcut Hub</h1>
+    <p>Master your tools. Boost your productivity.</p>
+    <a href="index.html" class="get-started-btn">Get Started</a>
+  </div>
+</body>
+</html>

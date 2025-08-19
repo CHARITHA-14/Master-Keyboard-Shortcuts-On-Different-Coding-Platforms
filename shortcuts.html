@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shortcuts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-btn">← Back to Apps</a>
+    <div class="header">
+      <h1 id="appTitle">Shortcuts</h1>
+      <button id="toggle-theme">Toggle Theme</button>
+    </div>
+    <div id="shortcutsContainer"></div>
+  </div>
+
+  <script src="apps.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const appId = params.get('app');
+    const app = shortcuts.find(s => s.id === appId);
+    const title = document.getElementById('appTitle');
+    const container = document.getElementById('shortcutsContainer');
+
+    if (app) {
+      title.textContent = app.name + " Shortcuts";
+      app.shortcuts.forEach(sc => {
+        const row = document.createElement('div');
+        row.className = 'shortcut-row';
+        row.innerHTML = `<span class="shortcut">${sc.windows}</span> / <span class="shortcut">${sc.mac}</span> – ${sc.action}`;
+        container.appendChild(row);
+      });
+    } else {
+      title.textContent = "App not found";
+    }
+
+    // Theme toggle
+    const btn = document.getElementById('toggle-theme');
+    btn.onclick = () => {
+      document.body.classList.toggle('dark');
+      localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+    };
+    if (localStorage.getItem('theme') === 'dark') {
+      document.body.classList.add('dark');
+    }
+  </script>
+</body>
+</html>

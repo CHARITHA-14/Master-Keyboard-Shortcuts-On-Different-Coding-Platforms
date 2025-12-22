@@ -62,54 +62,19 @@ const shortcuts = [
     "name": "VS Code",
     "shortcuts": [
       {
-        "windows": "Ctrl + A",
-        "mac": "Cmd + A",
-        "action": "Select All"
+        "windows": "Ctrl + P",
+        "mac": "Cmd + P",
+        "action": "Quick Open"
       },
       {
-        "windows": "Ctrl + C",
-        "mac": "Cmd + C",
-        "action": "Copy"
-      },
-      {
-        "windows": "Ctrl + V",
-        "mac": "Cmd + V",
-        "action": "Paste"
-      },
-      {
-        "windows": "Ctrl + X",
-        "mac": "Cmd + X",
-        "action": "Cut"
-      },
-      {
-        "windows": "Ctrl + Z",
-        "mac": "Cmd + Z",
-        "action": "Undo"
-      },
-      {
-        "windows": "Ctrl + Y",
-        "mac": "Cmd + Shift + Z",
-        "action": "Redo"
+        "windows": "Ctrl + Shift + P",
+        "mac": "Cmd + Shift + P",
+        "action": "Command Palette"
       },
       {
         "windows": "Ctrl + S",
         "mac": "Cmd + S",
         "action": "Save"
-      },
-      {
-        "windows": "Ctrl + P",
-        "mac": "Cmd + P",
-        "action": "Print / Command Palette"
-      },
-      {
-        "windows": "Ctrl + F",
-        "mac": "Cmd + F",
-        "action": "Find"
-      },
-      {
-        "windows": "Ctrl + H",
-        "mac": "Cmd + H",
-        "action": "Replace"
       },
       {
         "windows": "Ctrl + N",
@@ -122,34 +87,59 @@ const shortcuts = [
         "action": "Open File"
       },
       {
-        "windows": "Ctrl + B",
-        "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "windows": "Ctrl + F",
+        "mac": "Cmd + F",
+        "action": "Find"
       },
       {
-        "windows": "Ctrl + Shift + N",
-        "mac": "Cmd + Shift + N",
-        "action": "New Window"
+        "windows": "Ctrl + H",
+        "mac": "Cmd + H",
+        "action": "Replace"
+      },
+      {
+        "windows": "Ctrl + B",
+        "mac": "Cmd + B",
+        "action": "Toggle Sidebar"
+      },
+      {
+        "windows": "Ctrl + `",
+        "mac": "Ctrl + `",
+        "action": "Toggle Integrated Terminal"
       },
       {
         "windows": "Ctrl + Tab",
-        "mac": "Cmd + Tab",
-        "action": "Switch Tabs"
-      },
-      {
-        "windows": "Alt + Tab",
-        "mac": "Cmd + `",
-        "action": "Switch Applications"
+        "mac": "Ctrl + Tab",
+        "action": "Switch Editor Tabs"
       },
       {
         "windows": "Ctrl + Shift + T",
         "mac": "Cmd + Shift + T",
-        "action": "Reopen closed tab"
+        "action": "Reopen Closed Editor"
       },
       {
-        "windows": "Ctrl + Shift + P",
-        "mac": "Cmd + Shift + P",
-        "action": "Command Palette / Settings"
+        "windows": "Ctrl + X",
+        "mac": "Cmd + X",
+        "action": "Cut"
+      },
+      {
+        "windows": "Ctrl + C",
+        "mac": "Cmd + C",
+        "action": "Copy"
+      },
+      {
+        "windows": "Ctrl + V",
+        "mac": "Cmd + V",
+        "action": "Paste"
+      },
+      {
+        "windows": "Ctrl + Z",
+        "mac": "Cmd + Z",
+        "action": "Suspend / EOF"
+      },
+      {
+        "windows": "Ctrl + Y",
+        "mac": "Cmd + Shift + Z",
+        "action": "Redo"
       }
     ]
   },
@@ -180,12 +170,12 @@ const shortcuts = [
       {
         "windows": "Ctrl + Z",
         "mac": "Cmd + Z",
-        "action": "Undo"
+        "action": "Suspend / EOF"
       },
       {
-        "windows": "Ctrl + Y",
+        "windows": "Ctrl + Shift + Z",
         "mac": "Cmd + Shift + Z",
-        "action": "Redo"
+        "action": "Step Forward"
       },
       {
         "windows": "Ctrl + S",
@@ -195,7 +185,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + P",
         "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "action": "Goto Anything"
       },
       {
         "windows": "Ctrl + F",
@@ -220,7 +210,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + B",
         "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "action": "Build"
       },
       {
         "windows": "Ctrl + Shift + N",
@@ -240,7 +230,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + Shift + T",
         "mac": "Cmd + Shift + T",
-        "action": "Reopen closed tab"
+        "action": "Open Type"
       },
       {
         "windows": "Ctrl + Shift + P",
@@ -291,7 +281,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + P",
         "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "action": "Print"
       },
       {
         "windows": "Ctrl + F",
@@ -314,9 +304,9 @@ const shortcuts = [
         "action": "Open File"
       },
       {
-        "windows": "Ctrl + B",
-        "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "windows": "Ctrl + Shift + B",
+        "mac": "Cmd + Shift + B",
+        "action": "Build Solution"
       },
       {
         "windows": "Ctrl + Shift + N",
@@ -387,7 +377,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + P",
         "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "action": "Print"
       },
       {
         "windows": "Ctrl + F",
@@ -412,7 +402,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + B",
         "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "action": "Bold"
       },
       {
         "windows": "Ctrl + Shift + N",
@@ -435,9 +425,9 @@ const shortcuts = [
         "action": "Reopen closed tab"
       },
       {
-        "windows": "Ctrl + Shift + P",
-        "mac": "Cmd + Shift + P",
-        "action": "Command Palette / Settings"
+        "windows": "Ctrl + 1",
+        "mac": "Cmd + 1",
+        "action": "Format Cells"
       }
     ]
   },
@@ -481,9 +471,9 @@ const shortcuts = [
         "action": "Save"
       },
       {
-        "windows": "Ctrl + P",
-        "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "windows": "Ctrl + L",
+        "mac": "Ctrl + L",
+        "action": "Clear Screen"
       },
       {
         "windows": "Ctrl + F",
@@ -508,12 +498,12 @@ const shortcuts = [
       {
         "windows": "Ctrl + B",
         "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "action": "Color Balance"
       },
       {
         "windows": "Ctrl + Shift + N",
         "mac": "Cmd + Shift + N",
-        "action": "New Window"
+        "action": "New Layer"
       },
       {
         "windows": "Ctrl + Tab",
@@ -567,9 +557,9 @@ const shortcuts = [
         "action": "Undo"
       },
       {
-        "windows": "Ctrl + Y",
-        "mac": "Cmd + Shift + Z",
-        "action": "Redo"
+        "windows": "Ctrl + E",
+        "mac": "Ctrl + E",
+        "action": "Move to Line End"
       },
       {
         "windows": "Ctrl + S",
@@ -577,9 +567,9 @@ const shortcuts = [
         "action": "Save"
       },
       {
-        "windows": "Ctrl + P",
-        "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "windows": "Ctrl + K",
+        "mac": "Cmd + K",
+        "action": "Quick Switcher"
       },
       {
         "windows": "Ctrl + F",
@@ -604,7 +594,7 @@ const shortcuts = [
       {
         "windows": "Ctrl + B",
         "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
+        "action": "Build Project"
       },
       {
         "windows": "Ctrl + Shift + N",
@@ -627,9 +617,9 @@ const shortcuts = [
         "action": "Reopen closed tab"
       },
       {
-        "windows": "Ctrl + Shift + P",
-        "mac": "Cmd + Shift + P",
-        "action": "Command Palette / Settings"
+        "windows": "Ctrl + Shift + R",
+        "mac": "Cmd + Shift + R",
+        "action": "Open Resource"
       }
     ]
   },
@@ -673,9 +663,9 @@ const shortcuts = [
         "action": "Save"
       },
       {
-        "windows": "Ctrl + P",
-        "mac": "Cmd + P",
-        "action": "Print / Command Palette"
+        "windows": "Ctrl + L",
+        "mac": "Ctrl + L",
+        "action": "Clear Screen"
       },
       {
         "windows": "Ctrl + F",
@@ -723,9 +713,9 @@ const shortcuts = [
         "action": "Reopen closed tab"
       },
       {
-        "windows": "Ctrl + Shift + P",
-        "mac": "Cmd + Shift + P",
-        "action": "Command Palette / Settings"
+        "windows": "Ctrl + /",
+        "mac": "Cmd + /",
+        "action": "Show Keyboard Shortcuts"
       }
     ]
   },
@@ -759,9 +749,9 @@ const shortcuts = [
         "action": "Undo"
       },
       {
-        "windows": "Ctrl + Y",
-        "mac": "Cmd + Shift + Z",
-        "action": "Redo"
+        "windows": "Ctrl + E",
+        "mac": "Ctrl + E",
+        "action": "Move to Line End"
       },
       {
         "windows": "Ctrl + S",
@@ -1021,96 +1011,17 @@ const shortcuts = [
     "id": "gmail",
     "name": "Gmail",
     "shortcuts": [
-      {
-        "windows": "Ctrl + A",
-        "mac": "Cmd + A",
-        "action": "Select All"
-      },
-      {
-        "windows": "Ctrl + C",
-        "mac": "Cmd + C",
-        "action": "Copy"
-      },
-      {
-        "windows": "Ctrl + V",
-        "mac": "Cmd + V",
-        "action": "Paste"
-      },
-      {
-        "windows": "Ctrl + X",
-        "mac": "Cmd + X",
-        "action": "Cut"
-      },
-      {
-        "windows": "Ctrl + Z",
-        "mac": "Cmd + Z",
-        "action": "Undo"
-      },
-      {
-        "windows": "Ctrl + Y",
-        "mac": "Cmd + Shift + Z",
-        "action": "Redo"
-      },
-      {
-        "windows": "Ctrl + S",
-        "mac": "Cmd + S",
-        "action": "Save"
-      },
-      {
-        "windows": "Ctrl + P",
-        "mac": "Cmd + P",
-        "action": "Print / Command Palette"
-      },
-      {
-        "windows": "Ctrl + F",
-        "mac": "Cmd + F",
-        "action": "Find"
-      },
-      {
-        "windows": "Ctrl + H",
-        "mac": "Cmd + H",
-        "action": "Replace"
-      },
-      {
-        "windows": "Ctrl + N",
-        "mac": "Cmd + N",
-        "action": "New File"
-      },
-      {
-        "windows": "Ctrl + O",
-        "mac": "Cmd + O",
-        "action": "Open File"
-      },
-      {
-        "windows": "Ctrl + B",
-        "mac": "Cmd + B",
-        "action": "Toggle Sidebar / Bold"
-      },
-      {
-        "windows": "Ctrl + Shift + N",
-        "mac": "Cmd + Shift + N",
-        "action": "New Window"
-      },
-      {
-        "windows": "Ctrl + Tab",
-        "mac": "Cmd + Tab",
-        "action": "Switch Tabs"
-      },
-      {
-        "windows": "Alt + Tab",
-        "mac": "Cmd + `",
-        "action": "Switch Applications"
-      },
-      {
-        "windows": "Ctrl + Shift + T",
-        "mac": "Cmd + Shift + T",
-        "action": "Reopen closed tab"
-      },
-      {
-        "windows": "Ctrl + Shift + P",
-        "mac": "Cmd + Shift + P",
-        "action": "Command Palette / Settings"
-      }
+      { "windows": "c", "mac": "c", "action": "Compose" },
+      { "windows": "/", "mac": "/", "action": "Search Mail" },
+      { "windows": "j", "mac": "j", "action": "Next Conversation" },
+      { "windows": "k", "mac": "k", "action": "Previous Conversation" },
+      { "windows": "o", "mac": "o", "action": "Open Conversation" },
+      { "windows": "u", "mac": "u", "action": "Back to Threadlist" },
+      { "windows": "e", "mac": "e", "action": "Archive" },
+      { "windows": "#", "mac": "#", "action": "Delete" },
+      { "windows": "r", "mac": "r", "action": "Reply" },
+      { "windows": "a", "mac": "a", "action": "Reply All" },
+      { "windows": "f", "mac": "f", "action": "Forward" }
     ]
   }
 ];
